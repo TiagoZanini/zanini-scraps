@@ -834,7 +834,7 @@ tr:hover td { background: var(--bg-2); }
 .auth-page {
     --curva-1:#67C343; --curva-2:#0C9C37; --curva-3:#67C343;  /* verdes do símbolo: seta, dobra, seta */
     position:relative; overflow:hidden;
-    display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px; background:var(--bg-0);
+    display:flex; align-items:center; justify-content:center; min-height:calc(100vh - 68px); min-height:calc(100svh - 68px); padding:24px; background:var(--bg-0);  /* 68px = topo fixo */
 }
 .brand-curves { position:absolute; left:0; bottom:0; width:100%; height:min(165px, 38.77vw); display:block; pointer-events:none; }  /* 145/374 da largura */
 .auth-page + .footer { margin-top:0; }  /* curvas encostam no rodapé do site */
@@ -859,6 +859,16 @@ tr:hover td { background: var(--bg-2); }
     font-size: 0.7rem;
     color: var(--text-muted);
     line-height: 1.7;
+}
+/* celular: a tela de acesso cabe inteira, com as curvas à vista */
+@media (max-width: 600px) {
+    .auth-page { padding:0 20px; }
+    .auth-card { padding:20px 20px 40px; }
+    .auth-symbol { margin-bottom:12px; }
+    .auth-card .subtitle { margin-bottom:20px; }
+    .auth-card .form-group { margin-bottom:14px; }
+    .auth-divider { margin:12px 0; }
+    .auth-footer { margin-top:20px; line-height:1.55; }
 }
 
 /* ─── EMPTY STATE (padrão da família) ─── */
