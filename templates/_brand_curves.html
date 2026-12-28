@@ -1,0 +1,28 @@
+{# Curvas de rodapé das telas de acesso — padrão visual do Grupo Zanini. Decorativo.
+   O desenho é compartilhado entre os apps: mude só as cores, em --curva-1/2/3 (style.css). #}
+<svg class="brand-curves" xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true" focusable="false" pointer-events="none">
+  <defs>
+    <linearGradient id="curvas-tinta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="0">
+      <stop offset="0" style="stop-color:var(--curva-1)"/>
+      <stop offset="0.48" style="stop-color:var(--curva-2)"/>
+      <stop offset="1" style="stop-color:var(--curva-3)"/>
+    </linearGradient>
+    <linearGradient id="curvas-desvanecer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.14"/>
+    </linearGradient>
+    <mask id="curvas-mascara"><rect width="400" height="160" fill="url(#curvas-desvanecer)"/></mask>
+  </defs>
+  <g opacity="0.74">
+    <g fill="url(#curvas-tinta)" mask="url(#curvas-mascara)">
+      <path d="M-10 12 C53 42 68 134 161 155 C202 165 260 144 299 108 S357 23 412 0 V170 H-10 Z" fill-opacity="0.075"/>
+      <path d="M-10 61 C61 84 56 142 145 164 C211 182 284 156 326 116 S369 66 412 51 V170 H-10 Z" fill-opacity="0.135"/>
+      <path d="M-10 103 C44 115 68 152 120 162 C189 179 253 189 321 144 S369 95 412 78 V170 H-10 Z" fill-opacity="0.205"/>
+    </g>
+    <g stroke="url(#curvas-tinta)" stroke-width="0.85" fill="none">
+      <path vector-effect="non-scaling-stroke" d="M-10 12 C53 42 68 134 161 155 C202 165 260 144 299 108 S357 23 412 0" stroke-opacity="0.34"/>
+      <path vector-effect="non-scaling-stroke" d="M-10 61 C61 84 56 142 145 164 C211 182 284 156 326 116 S369 66 412 51" stroke-opacity="0.57"/>
+      <path vector-effect="non-scaling-stroke" d="M-10 103 C44 115 68 152 120 162 C189 179 253 189 321 144 S369 95 412 78" stroke-opacity="0.83"/>
+    </g>
+  </g>
+</svg>

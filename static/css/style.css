@@ -831,8 +831,14 @@ tr:hover td { background: var(--bg-2); }
 .tab.active { color:var(--text-primary); border-bottom-color:#ffffff; }
 
 /* ─── AUTH (padrão da família: centralizado) ─── */
-.auth-page { display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px; background:var(--bg-0); }
-.auth-card { background:transparent; border:none; padding:40px 24px; width:100%; max-width:420px; text-align:center; }
+.auth-page {
+    --curva-1:#67C343; --curva-2:#0C9C37; --curva-3:#67C343;  /* verdes do símbolo: seta, dobra, seta */
+    position:relative; overflow:hidden;
+    display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px; background:var(--bg-0);
+}
+.brand-curves { position:absolute; left:0; bottom:0; width:100%; height:min(165px, 38.77vw); display:block; pointer-events:none; }  /* 145/374 da largura */
+.auth-page + .footer { margin-top:0; }  /* curvas encostam no rodapé do site */
+.auth-card { position:relative; background:transparent; border:none; padding:40px 24px; width:100%; max-width:420px; text-align:center; }
 .auth-symbol { width:56px; height:56px; margin:0 auto 20px; color:#ffffff; }
 .auth-symbol svg { width:100%; height:100%; display:block; }
 .auth-wordmark {
